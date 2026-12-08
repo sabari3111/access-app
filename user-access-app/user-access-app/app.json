@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "User Access App",
+    "slug": "user-access-app",
+    "scheme": "useraccess",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": ["expo-router", "expo-secure-store"],
+    "experiments": { "typedRoutes": true },
+    "web": { "bundler": "metro" }
+  }
+}
